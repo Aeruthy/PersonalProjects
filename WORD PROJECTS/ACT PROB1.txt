@@ -1,0 +1,146 @@
+PROBLEM 1
+
+#include <stdio.h>
+
+int main() 
+{
+    int totaldays, years, weeks, days;
+
+    printf("Enter the number of days: ");
+    scanf("%d", &totaldays);
+
+    years = totaldays / 365;  // 1 year = 365 days
+    weeks = (totaldays % 365) / 7; // remaining weeks
+    days = (totaldays % 365) % 7; // remaining days
+
+    printf("Years: %d\n", years);
+    printf("Weeks: %d\n", weeks);
+    printf("Days: %d\n", days);
+
+    return 0;
+}
+
+PROBLEM 2
+
+#include <stdio.h>
+
+int main() {
+    float weight1, weight2, avg;
+    int num1, num2;
+
+    // Input for Item 1
+    printf("Enter the weight of Item 1: ");
+    scanf("%f", &weight1);
+    printf("Enter the number of Item 1: ");
+    scanf("%d", &num1);
+
+    // Input for Item 2
+    printf("Enter the weight of Item 2: ");
+    scanf("%f", &weight2);
+    printf("Enter the number of Item 2: ");
+    scanf("%d", &num2);
+
+    avg = ((weight1 * num1) + (weight2 * num2)) / (num1 + num2);
+
+    printf("Average Value = %.6f\n", avg);
+
+    return 0;
+}
+
+PROBLEM 3
+
+#include <stdio.h>
+
+int main() {
+    char empID[11];
+    int workedHours;
+    float salaryPerHour, salary;
+
+    printf("Input the Employee's ID (Max. 10 chars): ");
+    scanf("%10s", empID);  // Reading up to 10 characters
+
+    printf("Input the working hrs: ");
+    scanf("%d", &workedHours);
+
+    printf("Salary amount/hr: ");
+    scanf("%f", &salaryPerHour);
+
+    salary = workedHours * salaryPerHour;
+
+    printf("Employees ID = %s\n", empID);
+    printf("Salary = %.2f\n", salary);
+
+    return 0;
+}
+
+PROBLEM 4
+
+#include <stdio.h>
+
+int main() {
+    int amount;
+    int bills1000, bills500, bills200, bills100, bills50, bills20;
+    int coins10, coins5, coins1;
+
+    printf("Input the amount: ");
+    scanf("%d", &amount);
+
+    bills1000 = amount / 1000;
+    amount = amount % 1000;
+
+    bills500 = amount / 500;
+    amount = amount % 500;
+
+    bills200 = amount / 200;
+    amount = amount % 200;
+
+    bills100 = amount / 100;
+    amount = amount % 100;
+
+    bills50 = amount / 50;
+    amount = amount % 50;
+
+    bills20 = amount / 20;
+    amount = amount % 20;
+
+    coins10 = amount / 10;
+    amount = amount % 10;
+
+    coins5 = amount / 5;
+    amount = amount % 5;
+
+    coins1 = amount; 
+    
+    printf("There are:\n");
+    printf("%d pcs of 1000.00 bills\n", bills1000);
+    printf("%d pcs of 500.00 bills\n", bills500);
+    printf("%d pcs of 200.00 bills\n", bills200);
+    printf("%d pcs of 100.00 bills\n", bills100);
+    printf("%d pcs of 50.00 bills\n", bills50);
+    printf("%d pcs of 20.00 bill or coin\n", bills20);
+    printf("%d pcs of 10.00 coins\n", coins10);
+    printf("%d pcs of 5.00 coins\n", coins5);
+    printf("%d pcs of 1.00 coins\n", coins1);
+
+    return 0;
+}
+
+PROBLEM 5
+
+#include<stdio.h>
+
+int main()
+{
+	int totalseconds, hours, minutes, seconds;
+	
+	printf("Enter the number of seconds:");
+	scanf("%d", &totalseconds);
+	
+	hours= totalseconds / 3600;
+	minutes= (totalseconds % 3600)/60;
+	seconds= totalseconds % 60;
+	
+	printf("H:M:S %d:%d:%d\n", hours, minutes, seconds);
+	
+	return 0;
+}

@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    char empID[11];
+    int workedHours;
+    float salaryPerHour, salary;
+
+    printf("Input the Employee's ID (Max. 10 chars): ");
+    scanf("%10s", empID);  // Reading up to 10 characters
+
+    printf("Input the working hrs: ");
+    scanf("%d", &workedHours);
+
+    printf("Salary amount/hr: ");
+    scanf("%f", &salaryPerHour);
+
+    salary = workedHours * salaryPerHour;
+
+    printf("Employees ID = %s\n", empID);
+    printf("Salary = %.2f\n", salary);
+
+    return 0;
+}

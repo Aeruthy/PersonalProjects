@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    float weight1, weight2, avg;
+    int num1, num2;
+
+    // Input for Item 1
+    printf("Enter the weight of Item 1: ");
+    scanf("%f", &weight1);
+    printf("Enter the number of Item 1: ");
+    scanf("%d", &num1);
+
+    // Input for Item 2
+    printf("Enter the weight of Item 2: ");
+    scanf("%f", &weight2);
+    printf("Enter the number of Item 2: ");
+    scanf("%d", &num2);
+
+    avg = ((weight1 * num1) + (weight2 * num2)) / (num1 + num2);
+
+    printf("Average Value = %.6f\n", avg);
+
+    return 0;
+}
